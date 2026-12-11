@@ -391,6 +391,7 @@ A collection of LeetCode questions
 | [3561-resulting-string-after-adjacent-removals](https://github.com/krshydv/Data-Structures-and-Algorithms/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3838-weighted-word-mapping](https://github.com/krshydv/Data-Structures-and-Algorithms/tree/master/3838-weighted-word-mapping) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/krshydv/Data-Structures-and-Algorithms/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3983-subsequence-after-one-replacement](https://github.com/krshydv/Data-Structures-and-Algorithms/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
@@ -689,6 +690,7 @@ A collection of LeetCode questions
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/krshydv/Data-Structures-and-Algorithms/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/krshydv/Data-Structures-and-Algorithms/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3643-flip-square-submatrix-vertically](https://github.com/krshydv/Data-Structures-and-Algorithms/tree/master/3643-flip-square-submatrix-vertically) |
+| [3983-subsequence-after-one-replacement](https://github.com/krshydv/Data-Structures-and-Algorithms/tree/master/3983-subsequence-after-one-replacement) |
 ## Monotonic Stack
 |  |
 | ------- |
